@@ -1,4 +1,4 @@
-### Water temperature measurement and control
+# Water temperature measurement and control
 ## Introduction
 **DS18B20** is a commonly used temperature sensor, which has the characteristics of small size, low cost, strong anti-interference ability and high precision.DS18B20 digital temperature sensor wiring convenient, packaged into a variety of occasions can be applied, such as pipe, threaded, magnet adsorption, stainless steel package, a variety of models(e.g. LTM8877, LTM8874) and so on.Mainly changes of its appearance is depended on the application.After the package DS18B20 can be used for cable trench temperature measurement, blast furnace water temperature measurement, boiler temperature measurement, room temperature measurement, agricultural greenhouse temperature measurement, clean room temperature, ammunition temperature and other non-limit temperature occasions. the characteristic of DS18B20 has Wear-resistant touch, small size, easy to use, diverse forms of packaging for a variety of small space equipment, digital temperature measurement and control.   
 
